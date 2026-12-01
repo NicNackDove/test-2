@@ -1,45 +1,44 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>P3471</title>
-    <style>
-        body { 
-            font-family: sans-serif; 
-            text-align: left; 
-            margin: 0 100px;
-            padding: 0;
-            background-color: white;
-        }
-        header {
-            background-color: #17273b;
-            padding: 20px;
-            margin-bottom: 30px;
-        }
-        h1 { 
-            color: #fafcff; 
-            margin: 0;
-        }
-        /* Style for the image container */
-        .image-container {
-            text-align: center;
-            margin-bottom: 30px;
-        }
-        .image-container img {
-            max-width: 100%;
-            height: auto;
-            border-radius: 8px; /* Optional: adds slightly rounded corners */
-        }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>P3471 Work Space</title> 
+<style>
+  body {
+    background-color: #b6d7e0; /* Side margins-adjust as needed */
+    margin: 0;
+    font-family: sans-serif;
+  }
+
+  .top-bar {
+    width: 100%;
+    background-color: #8ab2bd; /* Adjsut as needed */
+    color: #ffffff;            /* White background */
+    padding: 50px;
+    box-sizing: border-box;
+    text-align: center;
+  }
+
+  .top-bar h1 {
+    font-size: 22px;
+    margin: 0;
+    font-weight: 500;
+  }
+
+  .main-content {
+    background-color: #ffffff; /* White background  */
+    margin: 0 250px;           /* 250px side margins inlight green */
+    min-height: calc(100vh - 70px);
+    padding: 30px;
+    box-sizing: border-box;
+  }
+
+  @media (max-width: 900px) {
+    .main-content {
+      margin: 0 20px; /* This adjusts side margins on smaller screens */
+    }
+  }
+</style>
+
 </head>
-<body>
-    <header>
-        <h1>P3471 Instructor Space</h1>
-    </header>
-
-    <div class="image-container">
-        <img src="satellite.png" alt="Satellite">
-    </div>
-
-    <p>This page is used for P3471 demonstrations.</p>
-</body>
-</html>
